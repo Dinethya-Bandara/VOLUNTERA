@@ -1,0 +1,31 @@
+<template>
+    <div class="slds-p-around_large slds-text-align_center header-section">
+       <!-- <img src={logoUrl} alt="Voluntera Logo" class="logo" /> -->
+        <h1 class="slds-text-heading_large">SEARCH BY YOUR PREFERRED NGO</h1>
+        <p>Search your preferred NGO by the name or Registration Number.</p>
+
+        <div class="slds-form-element slds-m-vertical_medium slds-size_1-of-2 slds-align_absolute-center">
+            <div class="slds-form-element__control slds-input-has-icon slds-input-has-icon_right">
+                <svg class="slds-input__icon slds-input__icon_right slds-icon-text-default">
+                    <use xlink:href="/assets/icons/utility-sprite/svg/symbols.svg#search"></use>
+                </svg>
+                <div class="slds-form-element slds-m-vertical_medium slds-size_1-of-2 slds-align_absolute-center">
+                <lightning-input 
+                    type="search" 
+                    label="Search NGOs" 
+                    placeholder="Search NGOs..." 
+                    value={searchKey}
+                    onchange={handleSearchChange}>
+                </lightning-input>
+            </div>
+            <div>
+                <c-ngo-tile name="Beach Cleanup"></c-ngo-tile>
+                <c-ngo-tile name="Beach Cleanup"></c-ngo-tile>
+                <c-ngo-tile name="Beach Cleanup"></c-ngo-tile>
+
+            </div>
+
+            </div>
+        </div>
+    </div>
+</template>

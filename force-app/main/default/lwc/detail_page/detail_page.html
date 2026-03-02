@@ -1,0 +1,56 @@
+<template>
+
+
+    <div class="container">
+        <!-- Header Section -->
+        <div class="header">
+            <h2 class="slds-text-heading_large slds-text-color_default"><strong>Beach Cleanup</strong></h2>
+        </div>
+        <br><br>
+        <!-- About Section -->
+        <div class="slds-p-around_medium">
+            <h3 class="slds-text-heading_medium">About the Project</h3><br>
+            <p>
+                Join us for a community-driven Beach Cleanup event to help preserve the beauty of our coastline 
+                and protect marine life from harmful waste. Whether you're an environmental enthusiast or just looking 
+                to make a difference, everyone is welcome!
+            </p>
+
+            <!-- Event Details in 3 Columns -->
+            <div class="slds-grid slds-gutters slds-m-top_large">
+                <!-- Column 1: Locations -->
+                <div class="slds-col slds-size_1-of-3">
+                    <h3 class="slds-text-heading_medium">Locations</h3>
+                    <ul class="slds-list_dotted">
+                        <li>Colombo Beach</li>
+                        <li>Galle Face</li>
+                        <li>Negombo Coast</li>
+                        <li>Mount Lavinia Beach</li>
+                    </ul>
+                </div>
+
+                <!-- Column 2: Date & Time -->
+                <div class="slds-col slds-size_1-of-3">
+                    <h3 class="slds-text-heading_medium">Date & Time</h3>
+                    <p><strong>Date:</strong> June 27, 2025</p>
+                    <p><strong>Time:</strong> From : 9:00 AM</p>
+                </div>
+
+                <!-- Column 3: Contact Us -->
+                <div class="slds-col slds-size_1-of-3">
+                    <h3 class="slds-text-heading_medium">Contact Us</h3>
+                    <p>Email: asad@gmail.com</p>
+                    <p>Phone: +94 77 123 4567</p>
+                    <p>Address: 123 Marine Drive, Colombo, Sri Lanka</p>
+                </div>
+            </div>
+
+            <!-- Join Button -->
+            <div class="slds-m-top_x-large slds-align_absolute-center">
+                <lightning-textarea label="Your Feedback" value={feedback} onchange={handleFeedbackChange}></lightning-textarea><br><br>
+                
+                <lightning-button variant="brand" label="Register" onclick={handleRegister}></lightning-button>
+            </div>
+        </div>
+    </div>
+</template>

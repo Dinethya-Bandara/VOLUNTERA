@@ -1,0 +1,33 @@
+.header-section {
+    background-color: #227393;
+    color: rgb(10, 12, 11);
+    padding: 2rem;
+    border-radius: 0.5rem;
+}
+
+.logo {
+    width: 50px;
+    margin-bottom: 1rem;
+}
+
+.ngo-logo {
+    width: 100%;
+    max-height: 160px;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+
+.ngo-container {
+    background-color: #0d1b2a;  
+}
+
+.tileArea{
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    flex-wrap: wrap;
+    background-color: aliceblue;
+    width: 90%;
+    height: fit-content;
+    padding: 1rem;
+}

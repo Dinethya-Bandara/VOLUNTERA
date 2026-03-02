@@ -1,0 +1,63 @@
+ .header {
+            background-color: #d9f3ff;
+            padding: 1.5rem;
+            text-align: center;
+            font-size: 30px;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+        .container {
+            background-color: #02026b;
+            border-radius: 0.5rem;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            font-size: 20px;
+            color: rgb(249, 250, 251);
+        }
+
+        .slds-col {
+            padding: 1rem;
+        }
+
+        .about-section {
+    text-align: center;
+}
+
+.about-section h3 {
+    font-size: 1.5rem; /* You can increase this value for larger heading */
+    font-weight: bold;
+}
+
+.about-section p {
+    font-size: 1.1rem; /* Slightly larger paragraph text */
+    margin-top: 0.5rem;
+    line-height: 1.6;
+}
+
+/* Make the feedback section centered and responsive */
+.feedback-section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Make the textarea wider */
+.custom-feedback-textarea {
+    width: 500px !important;  /* Adjust as needed */
+    max-width: 90vw;
+}
+
+/* Change the label color of the textarea */
+.custom-feedback-textarea .slds-form-element__label {
+    color: #0070d2 !important; /* Salesforce blue, or any color you prefer */
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* Optional: Make the textarea itself look nicer */
+.custom-feedback-textarea textarea {
+    min-height: 120px;
+    font-size: 1rem;
+    border-radius: 0.5rem;
+    border: 1.5px solid #0070d2;
+}

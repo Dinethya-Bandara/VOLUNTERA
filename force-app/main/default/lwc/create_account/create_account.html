@@ -1,0 +1,28 @@
+<template>
+    <div class="register-container">
+        <div class="register-box">
+           <!--<img src="/resource/volunteraLogo" alt="Logo" class="logo" /> -->
+            <h2 class="heading">CREATE AN ACCOUNT</h2>
+            <div class="slds-grid slds-wrap">
+                <div class="slds-col slds-size_1-of-2 slds-p-right_x-small">
+                    <lightning-input label="First name" value={firstName} onchange={handleFirstName}></lightning-input>
+                </div>
+                <div class="slds-col slds-size_1-of-2 slds-p-left_x-small">
+                    <lightning-input label="Last name" value={lastName} onchange={handleLastName}></lightning-input>
+                </div>
+            </div>
+            <lightning-input class="slds-m-top_small" label="Email address" value={email} onchange={handleEmail}></lightning-input>
+            <div class="slds-grid slds-wrap slds-m-top_small">
+                <div class="slds-col slds-size_1-of-2 slds-p-right_x-small">
+                    <lightning-input type="password" label="Password" value={password} onchange={handlePassword}></lightning-input>
+                </div>
+                <div class="slds-col slds-size_1-of-2 slds-p-left_x-small">
+                    <lightning-input type="password" label="Confirm password" value={confirmPassword} onchange={handleConfirmPassword}></lightning-input>
+                </div>
+            </div>
+            <button class="create-btn" onclick={handleRegister}>Create an account</button>
+            <!--<a href="/createLater" class="login-link">Create account later</a> -->
+             <a class="login-link" onclick={handleContinue}>Continue</a>
+        </div>
+    </div>
+</template>

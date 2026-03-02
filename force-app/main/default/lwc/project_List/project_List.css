@@ -1,0 +1,39 @@
+.project-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 0.5rem;
+}
+
+.project-card {
+    border-radius: 1rem;
+    background: #1b2a41;
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+    min-height: 440px;
+    padding: 1rem;
+}
+
+.slds-badge {
+    background-color: #34cbdf;
+    color: #16325c;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    display: inline-block;
+    border-radius: 0.5rem;
+    padding: 0.3rem 0.8rem;
+}
+
+.heading-text {
+    font-weight: bold;
+    color: #fff;
+    background-color: #12647a;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.icon-inline {
+    vertical-align: middle;
+    margin-right: 0.2rem;
+}

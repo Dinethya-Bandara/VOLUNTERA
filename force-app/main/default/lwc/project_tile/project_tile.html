@@ -1,0 +1,10 @@
+<template>
+    <div class="project-grid">
+        <template for:each={projects} for:item="project">
+            <div key={project.Id} class="project-tile">
+                <div class="project-name">{project.Name}</div>
+                <button class="see-more-btn" onclick={handleSeeMore} data-id={project.Id}>See more</button>
+            </div>
+        </template>
+    </div>
+</template>
